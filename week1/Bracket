@@ -1,0 +1,24 @@
+#sridhar bracket
+stack = input("Enter a stack")
+#length = len(stack)
+def paranthesis(sequence):
+    #starting with count as 0
+    count = 0
+    #For loop to check characters in the inout sequence
+    for char in sequence:
+        #if the character is "(" count will be incremented by 1
+        if char == '(':
+            count += 1
+        #if the character is  ")" count will be decreased by  1
+        elif char == ')':
+            count -= 1
+        #the function returns the count value 
+    return count
+    #if loop for checking the count
+    #if the count is 0 that means the brackets match, loop retuns True.
+    #if the count is greater or lesser than 0 then the loop returns False.
+if  paranthesis(stack) ==0:
+        print("True")
+else:
+        print("False")
+

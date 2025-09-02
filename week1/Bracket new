@@ -1,0 +1,9 @@
+
+def parens_match(s: str) -> bool:
+    #only care about '(' and ')'
+
+    return s.count('(') == s.count(')')
+# take input from user
+while True:
+    word = input("Enter a string with parenthesis:")
+    print(parens_match(word))
