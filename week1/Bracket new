@@ -1,5 +1,5 @@
 
-def parens_match(s: str) -> bool:
+def parens_match(s):
     #only care about '(' and ')'
 
     return s.count('(') == s.count(')')
